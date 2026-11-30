@@ -4,7 +4,7 @@ A beginner-friendly personal portfolio website built with HTML and CSS.
 
 ## Before publishing
 1. Open `index.html`.
-2. Replace `Your Name` and `YOUR NAME` with your name.
+2. The portfolio is personalized for Keyaun Johnson.
 3. Replace `you@example.com` with your email.
 4. Replace `YOUR-USERNAME` with your GitHub username.
 5. Update the About and Skills sections so they accurately describe you.
